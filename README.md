@@ -42,6 +42,10 @@ Caesar Zeppeli, Vinegar Doppio, Risotto Nero<br>
 Thor Odinson, Gorr the God Butcher, Jolyne Cujoh<br>
 Ermes Costello, Narciso Anasui, Gyro Zeppeli <br>
 Johnny Joestar, Fluttershy, Hot Pants
+ <br>
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<br>
+**♡ Fictional Others**<br>
+Doctor Doom, Joseph Joestar & Sue Storm
         ㅤ<br>
       </th>
     </table>
