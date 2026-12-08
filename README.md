@@ -5,7 +5,7 @@
 <table border="7" align="center">
     <tr align="center"></tr>
       <th>
-        <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DoomReed.png" width="150" height="~" alt="VOID STAR"><br>
+        <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DoomReed.png" width="150" height="~" alt="DOOMREED"><br>
         $\color{#1a688c}{\textsf{SETH}}$ $\color{#ffffff}{\textsf{ㅤᴏʀㅤ}}$ $\color{#68b292}{\textsf{REED}}$<br>
 <a href="https://rentry.co/mrfantastic" rel="nofollow">rentry.co/mrfantastic</a>
       </th>
