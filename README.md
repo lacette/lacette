@@ -13,7 +13,7 @@
 
   <details>
   <summary>The Mister Fantastic of PonyTown</summary><h5 align="center">
-‎ <a href="https://github.com/pony-town-nominations"> pony-town-nominations </a> ₊ <a href="https://github.com/marvelous-pt‎"> marvelous-pt </a> ₊ <a href="https://github.com/juminotown"> juminotown </a> ₊ <a href="https://github.com/Knox-Event"> knox-event </a> ₊ <a href="https://github.com/THE-TEMPIST"> the-tempist</a> ₊ <a href="https://github.com/pt-everypony"> pt-everypony</a> ₊ <a href="https://github.com/PonyTown-collective"> ponyTown-collective</a>
+‎ <a href="https://github.com/pony-town-nominations"> pony-town-nominations </a> ₊ <a href="https://github.com/marvelous-pt‎"> marvelous-pt </a> ₊ <a href="https://github.com/juminotown"> juminotown </a> ₊ <a href="https://github.com/Knox-Event"> knox-event </a> ₊ <a href="https://github.com/THE-TEMPIST"> the-tempist</a> ₊ <a href="https://github.com/pt-everypony"> pt-everypony</a> ₊ <a href="https://github.com/PonyTown-collective"> ponytown-collective</a>
   </details>
 
 <div align="center">
